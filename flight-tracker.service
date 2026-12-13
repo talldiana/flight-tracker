@@ -1,0 +1,15 @@
+[Unit]
+Description=Flight tracker display
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=__USER__
+WorkingDirectory=__DIR__
+ExecStartPre=-+/bin/sh -c 'echo 0 > /sys/class/graphics/fbcon/cursor_blink'
+ExecStart=/usr/bin/python3 __DIR__/flight_tracker.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
