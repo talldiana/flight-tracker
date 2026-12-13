@@ -1,6 +1,6 @@
 # Flight tracker
 
-> 🚧 Work in progress: the software works, the 3D-printed case is still being designed.
+> Work in progress: the software works, the 3D-printed case is still being designed, final touch-ups needed.
 
 A small Raspberry Pi display that shows which planes are flying overhead right now, in the style of an airport departure board with amber dot-matrix letters.
 
@@ -52,3 +52,5 @@ Everything is in [`config.ini`](config.ini): location and radius, data source, n
 
 - [ ] 3D-printed case
 - [ ] Photos of the finished device
+- [ ] Final design touch ups
+- [ ] Final code touch ups
